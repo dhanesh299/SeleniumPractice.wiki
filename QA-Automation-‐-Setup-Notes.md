@@ -1,6 +1,6 @@
 Java Dependencies:
 
-Java JDK - Download Link: https://www.oracle.com/java/technologies/downloads/ 
+Java JDK - Download Link: https://www.oracle.com/java/technologies/downloads/
 Add Environment Variables: (Under System Variables)
 Java Path: 'JAVA_HOME' = 'C:\Program Files\Java\jdk-21.0.1'
 Java Bin Path: 'Path' = '%JAVA_HOME%\bin'

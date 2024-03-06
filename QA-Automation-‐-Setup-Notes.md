@@ -1,11 +1,16 @@
 Java Dependencies:
 
-Java JDK - Download Link: https://www.oracle.com/java/technologies/downloads/ 
+Java JDK - Download Link: https://www.oracle.com/java/technologies/downloads/
+
 Add Environment Variables: (Under System Variables)
+
 Java Path: 'JAVA_HOME' = 'C:\Program Files\Java\jdk-21.0.1'
 Java Bin Path: 'Path' = '%JAVA_HOME%\bin'
+
 Run command prompt: 'java -version'
+
 Something similar to below is displayed:
+
 "java version "21.0.1" 2023-10-17 LTS
 Java(TM) SE Runtime Environment (build 21.0.1+12-LTS-29)
 Java HotSpot(TM) 64-Bit Server VM (build 21.0.1+12-LTS-29, mixed mode, sharing)"

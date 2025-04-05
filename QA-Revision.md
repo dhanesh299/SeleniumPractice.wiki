@@ -1,4 +1,4 @@
-## Coding:
+## Coding - Queries - Commands
 
 ### 1. Java
 

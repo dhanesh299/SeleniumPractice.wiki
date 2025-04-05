@@ -1,4 +1,4 @@
-## Coding - Queries - Commands
+## Programming
 
 ### 1. Java
 
@@ -10,8 +10,8 @@
 * [Git Execution Flow](https://docs.google.com/document/d/1KBLqIIyHWuBG-xRaleyOK5uk5OC-6sVH2w9e9jl5_uo/edit?usp=sharing)
 
 ## Automation
-### [Quick Setup](https://docs.google.com/document/d/1V2d9sa9wwHrwNrykR3m61-BIJDTabpUsAzGc5Bznh_4/edit?usp=sharing)
-### [Quick Learning](https://docs.google.com/spreadsheets/d/1tFDewWHk0aLX-wPHj6Nkstnq8KEP45flHJq3duJRcIk/edit#gid=1757786201)
+* ### [Quick Setup](https://docs.google.com/document/d/1V2d9sa9wwHrwNrykR3m61-BIJDTabpUsAzGc5Bznh_4/edit?usp=sharing)
+* ### [Quick Learning](https://docs.google.com/spreadsheets/d/1tFDewWHk0aLX-wPHj6Nkstnq8KEP45flHJq3duJRcIk/edit#gid=1757786201)
 
 ## UI Automation
 

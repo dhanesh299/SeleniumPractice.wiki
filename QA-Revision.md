@@ -22,6 +22,8 @@
 
 ### 3. Cucumber
 ### 4. Excel DDT
+### 5. Log4j
+### 6. Maven
 
 ## API Automation
 
